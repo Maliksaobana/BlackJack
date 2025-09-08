@@ -15,6 +15,7 @@ let gameOver = true;
 startGame.addEventListener("click",
     start
 );
+
 newCard.onclick = addCard;
 
 
@@ -29,9 +30,12 @@ function randomNumber(){
         return randomness
     }
 }
+
 //declare start game functions
+
 function start(){
     gameOver = true;
+    booyah = false;
     let value1 = randomNumber();
     let value2 = randomNumber();
     storeCard = [value1,value2];
